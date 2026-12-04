@@ -1,3 +1,43 @@
+<a id="alba-index"></a>
+
+<p align="center">✧　 ·　 ˚　　☾　　⋆　　🎬　　⋆　　☽　　˚　 ·　 ✧</p>
+
+<p align="center"><sub>ALBA　 /　 🎬  ЗА КУЛИСАМИ　 /　 ТОМ 14</sub></p>
+
+<h1 align="center">d3script · за кулисами</h1>
+
+<p align="center"><i>Неофициальные сценарии для d3 и disguise</i></p>
+
+> 💌 **На полях**  
+> В длинном списке сценариев я первым делом отмечу три места. Где искать нужную реплику, как устроены слои и что стоит прочитать до запуска.
+
+### 🎀 Куда заглянуть
+
+| Лист | Закладка | Что здесь искать |
+| :---: | :--- | :--- |
+| 01 | **[What d3Script does](#what-d3script-does)** | Назначение |
+| 02 | **[How to use it](#how-to-use-it)** | Как начать |
+| 03 | **[BetterCueList](#bettercuelist)** | Список реплик |
+| 04 | **[LayerColorManager](#layercolormanager)** | Цвета слоёв |
+| 05 | **[TimelineImprovements.py](#timelineimprovementspy)** | Таймлайн |
+| 06 | **[Combining with a control surface](#combining-with-a-control-surface)** | Поверхность управления |
+| 07 | **[Warnings and Known Issues](#warnings-and-known-issues)** | Ограничения |
+
+<details>
+<summary><b>💡 Подготовка к репетиции</b></summary>
+
+1. Начни с ограничений и известных проблем.
+2. Выбери один сценарий для копии проекта.
+3. Запиши, как вернуться к исходному состоянию.
+
+</details>
+
+📎 **Оригинал**　[↗ danscully/d3script](https://github.com/danscully/d3script)　 ·　 Ниже сохранено руководство авторов.[^alba-notes]
+
+---
+
+<a id="alba-original"></a>
+
 # d3script
 <img src="sampleimages/menu.PNG" align="right" width="200px" />
 This is an unofficial scripting framework for external scripts in the d3/disguise media server.  Included is a loading mechanism, a menu UI, and a "standard library" of useful calls.  This project is completely unsupported by Disguise and myself and sure to get support to throw your ticket in the trash.  I recommend pairing it with a Streamdeck (or Loupedeck etc) and Bitfocus Companion to give yourself physical buttons to trigger scripts (see included sample Companion config).  I update this repo periodically as I make new scripts and improvements, but there is no formal release schedule or versioning.  There also many assumptions in the scripts provided.  For example, a script may require an existing layer with a specific name, etc.  Its always good to read the code looking for gotchas, and never use in Production unless you are comfortable owning the consequences.  As a rule, I only run these scripts on Editors, leaving the Director "clean" of my interference.
@@ -29,6 +69,9 @@ Here is an overview of the scripts included in this release:
 ## BetterCueList
 This script patches the existing Cue List widget so that if a valid cue number is entered in the search box, only exact matches are shown, or if no exact match exists in a track, the immediately preceding cue is shown (like the "Out of Order Sync" behavior in Eos).  It also supports sACN cue numbers as well.
 
+
+<p align="right"><sub>✦　02　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
+
 ## DeFlash
 This script will stop the transport control buttons from flashing, and instead have them highlight in a color.
 
@@ -37,6 +80,9 @@ This script will stop the transport control buttons from flashing, and instead h
 Might be best explained as an "Open Module" without time.  Lets you arrow most editor fields into one widget, as well as "newstyle" expression variables (those defined in an expressions device on variable layer module).  Optionally, by right-clicking on the field, you can add a "Green Match" value, which will add a green highlight if it matches the value.  Alternatively, you can specify min/max values and have that highlight show as a bar graph.
 
 <br clear="right" />
+
+
+<p align="right"><sub>✦　04　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
 
 ## EncoderLink
 Provides functions that are useful when combined with an external encoder, like the knobs on a Streamdeck plus.  Look at code and the Companion config for more information.
@@ -47,6 +93,9 @@ Ability to interact with an Eos lighting console.  Can create, delete, and retri
 
 <br clear="right" />
 
+
+
+<p align="right"><sub>✦　06　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
 
 ## FieldShortcuts
 <img src="sampleimages/fieldshortcuts.PNG" align="right" width="400px" />
@@ -62,6 +111,9 @@ Allows you to control the UI colors of layers on the timeline.  You can set diff
 <br clear="right" />
 
 
+
+<p align="right"><sub>✦　08　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
+
 ## LayerEditorImprovements
 <img src="sampleimages/LayerEditorImprovements.PNG" align="right" width="300px" />
 Pins the max height of any open layer editor to the distance between the state bar and the top of the timeline track.  Also, pins the layer editor to the left edge of the screen.  Opening multiple layer editors will tile them out side by side from left to right. THIS IS HIGHLY INVASIVE AND EXPERIMENTAL. I HAVE NOT THOROUGHLY TESTED THIS YET.
@@ -74,6 +126,9 @@ The Parent Layers script lets you automatically create expressions linking from 
 
 <br clear="right" />
 
+
+
+<p align="right"><sub>✦　10　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
 
 ## PresetManager
 <img src="sampleimages/PresetManager.PNG" align="right" width="600px" />
@@ -88,6 +143,9 @@ The Screen Config Helper aids in and speeds up the creation of Animate Object pr
 
 <br clear="right" />
 
+
+
+<p align="right"><sub>✦　12　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
 
 ## StatusWidget.py
 <img src="sampleimages/StatusWidget.PNG" />
@@ -104,6 +162,9 @@ This script will create a ExpVar module on your timeline to implement simple ste
 
 <br clear="right" />
 
+
+<p align="right"><sub>✦　14　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
+
 ## TimelineImprovements.py
 <img src="sampleimages/TimelineImprovements.PNG" align="right" width="600px" />
 Partially overrides the drawing of the track/timeline in order to add markers on layers to indicate the location of keyframes (if any) for that layer.  Also changes the "selected layer" drawing to instead be a bright yellow outline because I find the UI conventions between "selected layer" and "layer with editor opened" to be confusing.
@@ -114,6 +175,9 @@ Partially overrides the drawing of the track/timeline in order to add markers on
 The Timetool script can insert time at the current playhead render position. I built this to automate adding a known number of seconds to the timeline repeatedly (I always make new cues 30 seconds long, for example).  Time should be entered into the dialog (or passed as a string to the script if calling it directly) as "seconds.frames".  It only understands seconds and frames - not full timecode values.  WARNING: DOES NOT BEHAVE WELL WITH AUDIO/QUANTIZED TRACKS.  ALSO ASSUMES 30/60FPS BUT THAT WILL HOPEFULLY BE FIXED IN THE NEXT RELEASE.  SUPER EXPERIMENTAL AND TOUCHES EVERY PART OF YOUR TRACK/TIMELINE.  TEST IN YOUR SETUP BEFORE USING.
 
 <br />
+
+
+<p align="right"><sub>✦　16　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
 
 ## TrackTools.py
 <img src="sampleimages/TrackTools.PNG" align="right" width="200px" />
@@ -139,3 +203,14 @@ I use a streamdeck with Bitfocus Companion, which can send string commands over 
 
 Created by Dan Scully (with copious amounts of copy and paste from others)
 dan@danscully.com
+
+
+---
+
+<p align="center">✧　 ·　 ˚　　☾　　⋆　　🎬　　⋆　　☽　　˚　 ·　 ✧</p>
+
+<p align="center"><sub>АЛЬБА　 ·　 d3script · за кулисами　 ·　 КОНЕЦ ЗАПИСИ</sub></p>
+
+[📖 Оглавление](#alba-index)　 ·　 [↑ Начало руководства](#alba-original)　 ·　 [↗ danscully/d3script](https://github.com/danscully/d3script)
+
+[^alba-notes]: Русская страница с закладками подготовлена для этого форка. Код, лицензия и условия использования остаются у исходного проекта. Идея на полях — предложение для пробы.
